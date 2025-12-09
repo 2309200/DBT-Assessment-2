@@ -1,0 +1,17 @@
+
+version: 2
+
+models:
+  - name: dim_teams
+    description: "Teams dimension sourced only from staging views"
+    columns:
+      - name: TeamID
+        description: "Surrogate key generated from normalized team name"
+        tests: [not_null, unique]
+      - name: TeamName
+        description: "Normalized team display name"
+        tests: [not_null, unique]
+      - name: CreatedAt
+        tests: [not_null]
+      - name: UpdatedAt
+        tests: [not_null]

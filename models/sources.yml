@@ -1,0 +1,11 @@
+
+# models/sources.yml
+version: 2
+
+sources:
+  - name: raw
+    database: DBT2
+    schema: WORKSPACE
+    tables:
+      - name: IPL_MATCHES_2008_2022
+      - name: IPL_BALL_BY_BALL_2008_2022

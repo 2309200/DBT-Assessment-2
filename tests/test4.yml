@@ -1,0 +1,18 @@
+
+version: 2
+
+models:
+  - name: dim_city
+    description: "City dimension sourced from staging matches"
+    columns:
+      - name: CityId
+        description: "Surrogate key generated from normalized city name"
+        tests: [not_null, unique]
+      - name: City
+        description: "Normalized city name"
+        tests: [not_null, unique]
+      - name: CreatedAt
+        tests: [not_null]
+      - name: UpdatedAt
+        tests: [not_null]
+        

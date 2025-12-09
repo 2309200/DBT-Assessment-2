@@ -1,0 +1,17 @@
+
+version: 2
+
+models:
+  - name: dim_players
+    description: "Players dimension sourced from staging views"
+    columns:
+      - name: PlayerId
+        description: "Surrogate key generated from normalized player name"
+        tests: [not_null, unique]   
+      - name: PlayerName
+        description: "Normalized player display name"
+        tests: [not_null]           
+      - name: CreatedAt
+        tests: [not_null]
+      - name: UpdatedAt
+        tests: [not_null]

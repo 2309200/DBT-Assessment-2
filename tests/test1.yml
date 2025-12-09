@@ -1,0 +1,17 @@
+
+version: 2
+
+models:
+  - name: dim_sessions
+    description: "Sessions (seasons) dimension sourced from staging matches"
+    columns:
+      - name: SessionId
+        description: "Surrogate key generated from Session string"
+        tests: [not_null, unique]
+      - name: Session
+        description: "Season label (e.g., '2014', '2020/21')"
+        tests: [not_null, unique]
+      - name: CreatedAt
+        tests: [not_null]
+      - name: UpdatedAt
+        tests: [not_null]

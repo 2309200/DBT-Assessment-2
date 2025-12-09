@@ -1,0 +1,17 @@
+
+version: 2
+
+models:
+  - name: dim_venue
+    description: "Venue dimension sourced from staging matches"
+    columns:
+      - name: VenueId
+        description: "Surrogate key generated from normalized venue name"
+        tests: [not_null, unique]
+      - name: Venue
+        description: "Normalized venue name"
+        tests: [not_null, unique]
+      - name: CreatedAt
+        tests: [not_null]
+      - name: UpdatedAt
+        tests: [not_null]

@@ -1,0 +1,30 @@
+
+version: 2
+models:
+  - name: fact_bowling_scorecard
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: ["PlayerID", "TeamID"]
+    columns:
+      - name: Id
+        tests: [not_null, unique]
+      - name: PlayerID
+        tests: [not_null]
+      - name: TeamID
+        tests: [not_null]
+      - name: TotalRuns
+        tests: [not_null]
+      - name: TotalOvers
+        tests: [not_null]
+      - name: TotalSixes
+        tests: [not_null]
+      - name: TotalFours
+        tests: [not_null]
+      - name: TotalWickets
+        tests: [not_null]
+      - name: BowlingAverage
+      - name: CreatedAt
+        tests: [not_null]
+      - name: UpdatedAt
+        tests: [not_null]
